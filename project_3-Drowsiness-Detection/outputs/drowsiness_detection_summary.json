@@ -1,0 +1,14 @@
+{
+    "video": "drowsiness_detection.mp4",
+    "total_unique_people_detected": 2,
+    "peak_sleeping_count": 1,
+    "people_who_reached_sleeping_status": [
+        {
+            "person": 2,
+            "estimated_age": 17
+        }
+    ],
+    "processed_frames": 108,
+    "analysis_fps": 6.25,
+    "sleeping_threshold_seconds": 1.5
+}

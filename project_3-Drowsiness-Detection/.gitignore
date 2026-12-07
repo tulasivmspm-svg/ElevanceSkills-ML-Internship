@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset files
+dataset/
+
+# Test inputs
+test_inputs/
+
+# Generated videos and temporary Streamlit files
+outputs/*.mp4
+outputs/streamlit_upload_*
+outputs/debug_eye_crops/
+
+# Debug crop archives
+outputs/*eye_crops*.zip
+
+# Personal test image
+outputs/face_eye_test.jpg
+
+# Backup source file
+src/face_eye_detection_backup.py
+
+# Temporary files
+*.tmp
+.DS_Store
