@@ -2,6 +2,12 @@
 
 An AI-powered drowsiness detection system that analyzes images and videos to identify people, classify their eye states, estimate the age of sleeping people, and display detection summaries.
 
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+[AI-Based Drowsiness Detection System](https://drowsy-detect.streamlit.app/)
+
 ## Features
 
 - Detect multiple faces in an image or video.
