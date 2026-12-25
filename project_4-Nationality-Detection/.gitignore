@@ -1,0 +1,8 @@
+dataset/
+outputs/
+test_inputs/
+__pycache__/
+*.pyc
+models/nationality_cnn.pth
+models/nationality_resnet18.pth
+models/nationality_resnet18_regularized.pth

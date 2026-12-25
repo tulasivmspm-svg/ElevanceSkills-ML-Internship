@@ -1,0 +1,6 @@
+streamlit
+torch
+torchvision
+numpy<2
+Pillow
+opencv-python-headless
