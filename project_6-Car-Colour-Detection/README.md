@@ -1,4 +1,10 @@
 # AI Car Colour Detection and People Counting
+## Live Demo
+
+Try the deployed Car Colour Detection application:
+
+[🚗 Car Colour Detection – Live App](https://car-colour-detection.streamlit.app/)
+
 
 ## Project Overview
 
