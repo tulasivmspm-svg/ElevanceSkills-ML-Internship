@@ -239,7 +239,7 @@ Each project has its own dependencies and execution commands. Refer to its READM
 
 ## Author
 
-**Tulsi**  
+**Tulasi**  
 B.Tech – Artificial Intelligence and Data Science  
 Machine Learning Internship – ElevanceSkills
 
