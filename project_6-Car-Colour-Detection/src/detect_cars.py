@@ -50,7 +50,7 @@ transform = transforms.Compose([
 
 # -------------------- LOAD YOLO --------------------
 
-detector = YOLO("yolov8n.pt")
+detector = YOLO(str(ROOT / "yolov8n.pt"))
 
 
 # -------------------- COLOUR PREDICTION --------------------
