@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# IDE
+.vscode/
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Dataset
+dataset/raw/
+dataset/processed/
+dataset/real_world/
+
+# Temporary files
+*.log
+.DS_Store

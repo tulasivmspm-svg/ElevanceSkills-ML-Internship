@@ -1,0 +1,16 @@
+{
+    "model": "ResNet18 fine-tuned",
+    "classes": [
+        "Black",
+        "Blue",
+        "Green",
+        "Grey",
+        "Orange",
+        "Red",
+        "Silver",
+        "White",
+        "Yellow"
+    ],
+    "best_validation_accuracy": 0.8734177215189873,
+    "epochs": 12
+}
