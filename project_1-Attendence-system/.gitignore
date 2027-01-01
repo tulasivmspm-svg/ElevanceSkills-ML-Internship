@@ -1,0 +1,29 @@
+# Student biometric data
+student_data/
+
+# Datasets
+dataset/
+
+# Generated models and embeddings
+models/*.npz
+models/*.pth
+models/*.pt
+models/*.yml
+models/*.onnx
+models/*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private attendance records
+attendance.db
+attendance.csv
+attendance_test.csv
+attendance_report.xlsx
+attendance_*.csv
+attendance_*.xlsx
+
+# Private environment files
+.env
+.streamlit/secrets.toml
